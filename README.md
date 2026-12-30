@@ -6,7 +6,7 @@
   <img src="https://komarev.com/ghpvc/?username=0RafasLife&label=Profile%20views&style=flat-square&color=B36A7C" />
 </p>
 
-🌸 **Reverse Engineering • Software Architecture • Offensive Security • UI/UX Enthusiast**
+🌸 **Reverse Engineering • Offensive Security • UI/UX Enthusiast**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=B36A7C&height=60&section=header"/>
 </div>
